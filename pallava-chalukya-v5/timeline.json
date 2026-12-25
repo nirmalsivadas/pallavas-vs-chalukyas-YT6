@@ -1,0 +1,122 @@
+[
+  {
+    "start": 0,
+    "end": 44.22,
+    "visual": "M",
+    "description": "Political map"
+  },
+  {
+    "start": 44.22,
+    "end": 49.5,
+    "visual": "01",
+    "description": "Deccan invasion"
+  },
+  {
+    "start": 49.5,
+    "end": 62.74,
+    "visual": "M",
+    "description": "Political map"
+  },
+  {
+    "start": 62.74,
+    "end": 66.8,
+    "visual": "02",
+    "description": "Pallava troops"
+  },
+  {
+    "start": 66.8,
+    "end": 70.6,
+    "visual": "03",
+    "description": "Rival formations"
+  },
+  {
+    "start": 70.6,
+    "end": 74.6,
+    "visual": "B1",
+    "description": "Counteroffensive in motion"
+  },
+  {
+    "start": 74.6,
+    "end": 78.8,
+    "visual": "07",
+    "description": "Capture of Vatapi"
+  },
+  {
+    "start": 78.8,
+    "end": 97.5,
+    "visual": "M",
+    "description": "Political map"
+  },
+  {
+    "start": 97.5,
+    "end": 101.75,
+    "visual": "06",
+    "description": "Chalukya army returns"
+  },
+  {
+    "start": 101.75,
+    "end": 106.2,
+    "visual": "B3",
+    "description": "Countercampaign in motion"
+  },
+  {
+    "start": 106.2,
+    "end": 109.76,
+    "visual": "M",
+    "description": "Political map"
+  },
+  {
+    "start": 109.76,
+    "end": 113.95,
+    "visual": "04",
+    "description": "Pallava counterattack"
+  },
+  {
+    "start": 113.95,
+    "end": 118,
+    "visual": "05",
+    "description": "Peruvalanallur: illustrative close-up"
+  },
+  {
+    "start": 118,
+    "end": 122.24,
+    "visual": "B4",
+    "description": "Battle and retreat"
+  },
+  {
+    "start": 122.24,
+    "end": 131.9,
+    "visual": "M",
+    "description": "Political map"
+  },
+  {
+    "start": 131.9,
+    "end": 137.5,
+    "visual": "09",
+    "description": "Entry into Kanchi"
+  },
+  {
+    "start": 137.5,
+    "end": 142.1,
+    "visual": "10",
+    "description": "Temple gifts"
+  },
+  {
+    "start": 142.1,
+    "end": 147.77,
+    "visual": "M",
+    "description": "Political map"
+  },
+  {
+    "start": 147.77,
+    "end": 152.8,
+    "visual": "08",
+    "description": "Vatapi victory remembered"
+  },
+  {
+    "start": 152.8,
+    "end": 178.756,
+    "visual": "M",
+    "description": "Political map"
+  }
+]
