@@ -1,0 +1,85 @@
+[Script Info]
+Title: Pallava–Chalukya Wars V3
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Documentary,Lato,48,&H00F1F0E8,&H00F1F0E8,&H001E2524,&H601E2524,-1,0,0,0,100,100,0,0,1,3,1,2,100,165,320,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.97,Documentary,,0,0,0,,Pallava vs Chalukya:
+Dialogue: 0,0:00:02.48,0:00:04.14,Documentary,,0,0,0,,The War for Southern India.
+Dialogue: 0,0:00:04.74,0:00:05.96,Documentary,,0,0,0,,For more than a century,
+Dialogue: 0,0:00:06.18,0:00:09.73,Documentary,,0,0,0,,the Pallavas of {\c&H82C7EE&}Kanchipuram{\c&H00F1F0E8&} and\NBadami Chalukyas of {\c&H82C7EE&}Vatapi{\c&H00F1F0E8&},
+Dialogue: 0,0:00:10.00,0:00:10.83,Documentary,,0,0,0,,today’s Badami,
+Dialogue: 0,0:00:11.19,0:00:13.33,Documentary,,0,0,0,,fought for supremacy across the\NDeccan.
+Dialogue: 0,0:00:13.83,0:00:17.29,Documentary,,0,0,0,,Their contested frontier stretched\Nfrom the Krishna valley towards the
+Dialogue: 0,0:00:17.29,0:00:17.64,Documentary,,0,0,0,,Kaveri.
+Dialogue: 0,0:00:18.10,0:00:21.99,Documentary,,0,0,0,,Control of {\c&H82C7EE&}Vengi{\c&H00F1F0E8&} and northern Tamil\Nterritories made each campaign
+Dialogue: 0,0:00:21.99,0:00:23.40,Documentary,,0,0,0,,strategically important.
+Dialogue: 0,0:00:23.93,0:00:26.29,Documentary,,0,0,0,,Earlier tensions may reach back to\NSimhavishnu,
+Dialogue: 0,0:00:26.65,0:00:30.24,Documentary,,0,0,0,,but sustained campaigns erupted\Nunder Pallava king Mahendravarman
+Dialogue: 0,0:00:30.24,0:00:30.74,Documentary,,0,0,0,,the First
+Dialogue: 0,0:00:31.05,0:00:33.33,Documentary,,0,0,0,,and Chalukya emperor Pulakeshin\Nthe Second.
+Dialogue: 0,0:00:33.77,0:00:35.53,Documentary,,0,0,0,,Pulakeshin expanded east,
+Dialogue: 0,0:00:35.74,0:00:39.73,Documentary,,0,0,0,,defeating the Vishnukundins and\Nplacing his brother Vishnuvardhana
+Dialogue: 0,0:00:39.73,0:00:40.94,Documentary,,0,0,0,,at {\c&H82C7EE&}Vengi{\c&H00F1F0E8&} around 624.
+Dialogue: 0,0:00:41.39,0:00:43.74,Documentary,,0,0,0,,This created the Eastern Chalukya\Nbranch.
+Dialogue: 0,0:00:44.22,0:00:46.43,Documentary,,0,0,0,,Then he invaded Pallava territory.
+Dialogue: 0,0:00:46.94,0:00:50.00,Documentary,,0,0,0,,His Aihole inscription of 634–35
+Dialogue: 0,0:00:50.23,0:00:53.75,Documentary,,0,0,0,,boasts he drove the Pallava ruler\Nbehind Kanchi’s walls.
+Dialogue: 0,0:00:54.14,0:00:57.54,Documentary,,0,0,0,,A Pallava grant records a victory at\NPullalur, near Kanchi,
+Dialogue: 0,0:00:57.86,0:00:59.22,Documentary,,0,0,0,,but does not name the enemy.
+Dialogue: 0,0:00:59.69,0:01:02.30,Documentary,,0,0,0,,Its link to Pulakeshin’s campaign\Nremains debated.
+Dialogue: 0,0:01:02.74,0:01:05.97,Documentary,,0,0,0,,Mahendravarman’s son,\NNarasimhavarman the First, known
+Dialogue: 0,0:01:05.97,0:01:06.63,Documentary,,0,0,0,,as Mamalla,
+Dialogue: 0,0:01:06.96,0:01:08.06,Documentary,,0,0,0,,turned the war around.
+Dialogue: 0,0:01:08.56,0:01:11.56,Documentary,,0,0,0,,Pallava records celebrate victories\Nover Pulakeshin at Pariyala,
+Dialogue: 0,0:01:11.56,0:01:12.12,Documentary,,0,0,0,,Manimangalam
+Dialogue: 0,0:01:12.30,0:01:13.90,Documentary,,0,0,0,,and Suramara.
+Dialogue: 0,0:01:14.32,0:01:17.45,Documentary,,0,0,0,,Around 642, his forces captured\NVatapi.
+Dialogue: 0,0:01:17.91,0:01:20.58,Documentary,,0,0,0,,Narasimhavarman took the title\NVatapikonda —
+Dialogue: 0,0:01:20.96,0:01:22.20,Documentary,,0,0,0,,conqueror of {\c&H82C7EE&}Vatapi{\c&H00F1F0E8&}.
+Dialogue: 0,0:01:22.69,0:01:25.26,Documentary,,0,0,0,,Pulakeshin’s final fate remains\Nuncertain.
+Dialogue: 0,0:01:25.83,0:01:27.31,Documentary,,0,0,0,,For roughly thirteen years,
+Dialogue: 0,0:01:27.54,0:01:30.80,Documentary,,0,0,0,,Pallava influence extended into\Nparts of the southern Chalukya
+Dialogue: 0,0:01:30.80,0:01:31.33,Documentary,,0,0,0,,dominions.
+Dialogue: 0,0:01:31.77,0:01:34.63,Documentary,,0,0,0,,The Chalukyas recovered under\NVikramaditya the First,
+Dialogue: 0,0:01:34.84,0:01:37.46,Documentary,,0,0,0,,who restored the dynasty with\NWestern Ganga support.
+Dialogue: 0,0:01:37.80,0:01:40.16,Documentary,,0,0,0,,Facing three successive Pallava\Nkings,
+Dialogue: 0,0:01:40.42,0:01:41.66,Documentary,,0,0,0,,he invaded their lands,
+Dialogue: 0,0:01:41.85,0:01:42.87,Documentary,,0,0,0,,claimed {\c&H82C7EE&}Kanchipuram{\c&H00F1F0E8&}
+Dialogue: 0,0:01:43.11,0:01:44.62,Documentary,,0,0,0,,and marched towards the Kaveri.
+Dialogue: 0,0:01:45.06,0:01:48.74,Documentary,,0,0,0,,His son Vinayaditya and grandson\NVijayaditya continued the
+Dialogue: 0,0:01:48.74,0:01:49.38,Documentary,,0,0,0,,campaigns.
+Dialogue: 0,0:01:49.76,0:01:52.70,Documentary,,0,0,0,,But Pallava king\NParamesvaravarman the First struck
+Dialogue: 0,0:01:52.70,0:01:52.99,Documentary,,0,0,0,,back.
+Dialogue: 0,0:01:53.42,0:01:56.45,Documentary,,0,0,0,,At {\c&H82C7EE&}Peruvalanallur{\c&H00F1F0E8&}, probably after\N674,
+Dialogue: 0,0:01:56.85,0:01:59.57,Documentary,,0,0,0,,Pallava records say the Chalukya\Narmy was routed
+Dialogue: 0,0:01:59.83,0:02:01.89,Documentary,,0,0,0,,and Vikramaditya forced to retreat.
+Dialogue: 0,0:02:02.24,0:02:03.31,Documentary,,0,0,0,,In the eighth century,
+Dialogue: 0,0:02:03.53,0:02:06.83,Documentary,,0,0,0,,Chalukya king Vikramaditya the\NSecond invaded under Pallava
+Dialogue: 0,0:02:06.83,0:02:08.12,Documentary,,0,0,0,,Nandivarman the Second.
+Dialogue: 0,0:02:08.54,0:02:11.65,Documentary,,0,0,0,,Chalukya records boast of repeated\Ncaptures of Kanchi.
+Dialogue: 0,0:02:11.90,0:02:15.82,Documentary,,0,0,0,,In a well-dated campaign around\N741 or 742,
+Dialogue: 0,0:02:16.22,0:02:17.26,Documentary,,0,0,0,,he entered the city,
+Dialogue: 0,0:02:17.50,0:02:18.13,Documentary,,0,0,0,,spared it
+Dialogue: 0,0:02:18.40,0:02:20.87,Documentary,,0,0,0,,and presented gifts to the\NKailasanatha temple.
+Dialogue: 0,0:02:21.47,0:02:25.11,Documentary,,0,0,0,,His inscriptions called it revenge for\NNarasimhavarman’s capture of
+Dialogue: 0,0:02:25.11,0:02:25.49,Documentary,,0,0,0,,{\c&H82C7EE&}Vatapi{\c&H00F1F0E8&}.
+Dialogue: 0,0:02:26.19,0:02:27.25,Documentary,,0,0,0,,So who won?
+Dialogue: 0,0:02:27.77,0:02:31.43,Documentary,,0,0,0,,The Pallavas achieved the war’s\Nmost spectacular victory by
+Dialogue: 0,0:02:31.43,0:02:32.48,Documentary,,0,0,0,,capturing {\c&H82C7EE&}Vatapi{\c&H00F1F0E8&}.
+Dialogue: 0,0:02:33.00,0:02:34.33,Documentary,,0,0,0,,The Chalukyas recovered,
+Dialogue: 0,0:02:34.62,0:02:35.65,Documentary,,0,0,0,,invaded Kanchi
+Dialogue: 0,0:02:35.89,0:02:38.08,Documentary,,0,0,0,,and repeatedly challenged Pallava\Npower.
+Dialogue: 0,0:02:38.50,0:02:40.50,Documentary,,0,0,0,,Neither conquered the other\Npermanently.
+Dialogue: 0,0:02:41.13,0:02:45.16,Documentary,,0,0,0,,The old rivalry ended when\NRashtrakuta Dantidurga defeated
+Dialogue: 0,0:02:45.16,0:02:47.53,Documentary,,0,0,0,,Kirtivarman the Second around 753,
+Dialogue: 0,0:02:47.93,0:02:50.21,Documentary,,0,0,0,,ending Badami Chalukya imperial\Nrule.
+Dialogue: 0,0:02:50.75,0:02:55.15,Documentary,,0,0,0,,The Pallavas survived until Chola\Nking Aditya the First defeated their
+Dialogue: 0,0:02:55.15,0:02:56.91,Documentary,,0,0,0,,last major ruler, Aparajita,
+Dialogue: 0,0:02:57.18,0:02:58.53,Documentary,,0,0,0,,in the late ninth century.
