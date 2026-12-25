@@ -1,0 +1,33 @@
+# Pallava–Chalukya Wars — version 2 production report
+
+## Delivered render
+- `Pallava_vs_Chalukya_V2.mp4`: 1080 × 1920, H.264, 30 fps nominal delivery, AAC stereo 44.1 kHz.
+- ffprobe: video 178.766667 seconds, 5363 frames; audio 178.756009 seconds. Full decode passed without reported errors. Under the 180-second limit.
+- Original narration MP3 and transcript match the supplied files byte-for-byte (SHA-256 in `qa/source_hashes.txt`). No narration rewriting, regeneration, gain change, time stretch or speech trimming. All 7,883,136 decoded voice samples were retained at unity gain; four trailing silent samples padded to align with the MP3 container duration. Final mix is encoded as AAC; it is not a bit-for-bit MP3 copy inside the MP4.
+- Mixed programme loudness −19.9 LUFS, true peak −2.2 dBFS. Source MP3 remains unchanged.
+- Original first-cut project and render were retained. No GitHub upload.
+
+## Visual changes actually rendered
+Ten new 1080×1920 plates, separate polygon masks, modern geographic coast and river linework, shaded relief, restrained parchment treatment, serif typography, prominent capital symbols and event labels. Corrected Badami latitude from the erroneous first-cut 16.82 to approximately 15.918° N. Aihole is identified separately. Removed hand-drawn straight river approximations in favour of WDBII hydrographic linework. `political_states.geojson` is a WGS84 editable source for the reconstructed regional polygons, suitable for import into QGIS; rendering clips the polygons to the geographic land mask.
+
+Political changes are animated as spatial mask transitions at Vengi, Vatapi, the Chalukya recovery, the Rashtrakuta rise and Chola succession. Distinct Eastern Chalukya state persists after the Badami dynasty's fall. Other campaign scenes retain underlying political state where permanent boundary change is not warranted. Routes are editorial arrows, not documented itineraries. Dashed outlines, lighter influence and hatched frontier/temporary zones communicate uncertainty. Map views remain on screen for about 97% of runtime (5.25-second battlefield cutaway). This deliberately exceeds the approximate 85% map target rather than adding ungenerated illustrations.
+
+Map animations include route reveals, moving pennants, pulsing targets, gentle map-only camera moves and transitions. An animated battlefield cutaway has articulated infantry, shields and spears, moving cavalry and elephant silhouettes, dust particles and an impact accent at 72.55 seconds. It remains a stylized procedural reconstruction, not hand-painted character animation.
+
+## Historical-geography basis and limitations
+- IGNOU, *States in India: 7th–13th centuries*, Unit 7, https://www.egyankosh.ac.in/bitstream/123456789/102530/1/Unit-7.pdf — broad Pallava northern Tamil/Tondaimandalam nucleus and expansion towards Kaveri; Chalukya expansion under Pulakeshin II.
+- Archaeological Survey of India, Annual Report 1906–07, https://indike.org/pramana/inp.archaeology.asi-ar.1906-07.c2.s51 — narrower Tondaimandalam-based interpretation of seventh/eighth-century Pallava territory. This motivates a separate translucent southern influence treatment instead of definite annexation.
+- Aihole inscription of Pulakeshin II (634–635), https://teluguhistory.org/en/inscriptions/aihole-pulakesin-ii/ — court eulogy, not neutral battlefield map. The narration's attributed claim is retained.
+- *Epigraphia Indica* XXII, https://jainqq.org/booktext/Epigraphia_Indica_Vol_22/032576 — records and differing interpretations of Pallava victories and the Chalukya restoration; precise extent of post-Vatapi Pallava occupation remains uncertain.
+- Tamil Arts Academy, *Facets of South Indian Art and Architecture*, chapter 28, https://www.tamilartsacademy.com/books/Facets/OPF/Chapter_28.html — Vikramaditya II's Kanchi/Kailasanatha inscription and temple context.
+- Original research dossier remains in the parent project. Geography: installed Basemap GSHHG intermediate coastline polygons, WDBII river linework, shadedrelief raster. Modern geographic data is not evidence for seventh-century political boundaries.
+
+The regional polygons were editorially reconstructed from broad textual geography, not traced from a scholarly time-specific atlas. The size, shape and evolution of each envelope must not be treated as established exact borders. The ninth-century epilogue is a broad successor-state illustration, not a complete dated reconstruction of Deccan politics. Pariyala and Suramara use a Kanchi-theatre callout; Pullalur and Peruvalanallur are regional callouts. Full historical expert review, detailed local insets and validation against additional scholarly cartography remain incomplete.
+
+## Audio
+A new original musical composition was rendered with the installed TimGM6mb General MIDI soundfont using FluidSynth: cello, strings, horn, choir, plucked sitar-like timbre, percussion and bells. Music changes tension by chapter and is automatically ducked against the speech envelope. Original synthesized/filtered foley accompanies march, hoof rhythms, elephant-like call, wind and synchronized sword impact. Music, effects and final mix stems are included. No third-party recorded foley was incorporated; these effects are still procedural approximations. Review soundfont licensing before distributing the soundfont itself (the soundfont is not packaged).
+
+## Environment and motion compromises
+The accessible workspace is not the requested Windows directory; QGIS/PyQGIS/QGIS MCP and previous Windows projects were not accessible. Maps were rendered with Basemap, Pillow and OpenCV; they are not QGIS exports. The project contains editable geographic GeoJSON and retains the original QGIS starter script in the parent project. ChatGPT ImageGen illustrations could not be incorporated into this local production environment; five prompts are provided, no image assets are falsely claimed. No battle/royal/temple paintings are in the final video.
+
+The first native 30-fps picture render reached 56.433 seconds before a runtime timeout. The remainder was rendered with 15 unique motion samples per second, frame-doubled to 30 fps, and concatenated. A full decode of the assembled result passed. The working raster was 900×1600, upscaled to 1080×1920; static plates are native 1080×1920. Some moving labels and the battlefield cutaway still need artistic refinement. The timeline was aligned to approximate narration phrase boundaries using detected pauses and transcript order; no forced alignment or manual word-level listening review was performed. This is a substantive V2 cut, not a claim that every premium-production requirement is satisfied.
