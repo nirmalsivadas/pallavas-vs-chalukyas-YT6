@@ -1,0 +1,3408 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 1,
+        "date": "EARLY 7TH CENTURY",
+        "kingdom": "badami",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.7,
+              17.1
+            ],
+            [
+              73.3,
+              20.2
+            ],
+            [
+              74.9,
+              21.2
+            ],
+            [
+              77.4,
+              21.3
+            ],
+            [
+              78.4,
+              19.9
+            ],
+            [
+              79.0,
+              18.2
+            ],
+            [
+              78.5,
+              16.4
+            ],
+            [
+              77.7,
+              14.9
+            ],
+            [
+              76.3,
+              14.3
+            ],
+            [
+              74.7,
+              14.5
+            ],
+            [
+              73.6,
+              15.0
+            ],
+            [
+              72.7,
+              17.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 1,
+        "date": "EARLY 7TH CENTURY",
+        "kingdom": "pallava",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0,
+              10.95
+            ],
+            [
+              79.3,
+              10.7
+            ],
+            [
+              80.1,
+              11.25
+            ],
+            [
+              80.6,
+              13.8
+            ],
+            [
+              81.0,
+              15.45
+            ],
+            [
+              79.4,
+              15.7
+            ],
+            [
+              78.2,
+              14.8
+            ],
+            [
+              77.8,
+              13.3
+            ],
+            [
+              78.0,
+              10.95
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 1,
+        "date": "EARLY 7TH CENTURY",
+        "kingdom": "pallava",
+        "status": "wash",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.6,
+              10.6
+            ],
+            [
+              79.8,
+              10.4
+            ],
+            [
+              80.1,
+              11.8
+            ],
+            [
+              78.5,
+              12.3
+            ],
+            [
+              77.6,
+              11.7
+            ],
+            [
+              77.6,
+              10.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 1,
+        "date": "EARLY 7TH CENTURY",
+        "kingdom": "vishnu",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.65,
+              15.4
+            ],
+            [
+              80.2,
+              14.9
+            ],
+            [
+              82.0,
+              15.4
+            ],
+            [
+              83.1,
+              17.5
+            ],
+            [
+              82.5,
+              18.8
+            ],
+            [
+              80.9,
+              19.2
+            ],
+            [
+              79.4,
+              18.5
+            ],
+            [
+              78.7,
+              17.1
+            ],
+            [
+              78.65,
+              15.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 1,
+        "date": "EARLY 7TH CENTURY",
+        "kingdom": "frontier",
+        "status": "hatch",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1,
+              14.1
+            ],
+            [
+              78.1,
+              13.8
+            ],
+            [
+              79.4,
+              14.2
+            ],
+            [
+              80.1,
+              15.2
+            ],
+            [
+              79.55,
+              15.9
+            ],
+            [
+              78.0,
+              15.85
+            ],
+            [
+              77.2,
+              15.2
+            ],
+            [
+              77.1,
+              14.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 1,
+        "date": "EARLY 7TH CENTURY",
+        "kingdom": "ganga",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.1,
+              11.25
+            ],
+            [
+              76.5,
+              10.9
+            ],
+            [
+              77.8,
+              11.45
+            ],
+            [
+              78.0,
+              12.8
+            ],
+            [
+              77.6,
+              14.25
+            ],
+            [
+              76.1,
+              14.1
+            ],
+            [
+              75.0,
+              13.0
+            ],
+            [
+              75.1,
+              11.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 1,
+        "date": "EARLY 7TH CENTURY",
+        "kingdom": "pandya",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.8,
+              8.15
+            ],
+            [
+              78.0,
+              8.15
+            ],
+            [
+              79.25,
+              9.25
+            ],
+            [
+              79.0,
+              10.65
+            ],
+            [
+              77.8,
+              10.8
+            ],
+            [
+              76.7,
+              10.0
+            ],
+            [
+              76.8,
+              8.15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 2,
+        "date": "c. 624 CE",
+        "kingdom": "badami",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.5,
+              16.9
+            ],
+            [
+              72.9,
+              20.7
+            ],
+            [
+              74.4,
+              21.7
+            ],
+            [
+              77.5,
+              21.8
+            ],
+            [
+              79.0,
+              20.6
+            ],
+            [
+              80.0,
+              18.7
+            ],
+            [
+              79.7,
+              17.0
+            ],
+            [
+              78.8,
+              15.6
+            ],
+            [
+              77.5,
+              14.5
+            ],
+            [
+              75.7,
+              14.2
+            ],
+            [
+              74.1,
+              14.4
+            ],
+            [
+              72.5,
+              16.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 2,
+        "date": "c. 624 CE",
+        "kingdom": "pallava",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.05,
+              11.45
+            ],
+            [
+              79.35,
+              11.1
+            ],
+            [
+              80.25,
+              11.6
+            ],
+            [
+              80.65,
+              13.5
+            ],
+            [
+              80.75,
+              14.65
+            ],
+            [
+              79.45,
+              14.9
+            ],
+            [
+              78.3,
+              14.2
+            ],
+            [
+              77.9,
+              13.0
+            ],
+            [
+              78.05,
+              11.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 2,
+        "date": "c. 624 CE",
+        "kingdom": "pallava",
+        "status": "wash",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.6,
+              10.6
+            ],
+            [
+              79.8,
+              10.4
+            ],
+            [
+              80.1,
+              11.8
+            ],
+            [
+              78.5,
+              12.3
+            ],
+            [
+              77.6,
+              11.7
+            ],
+            [
+              77.6,
+              10.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 2,
+        "date": "c. 624 CE",
+        "kingdom": "eastern",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.0,
+              15.2
+            ],
+            [
+              81.1,
+              15.25
+            ],
+            [
+              82.8,
+              16.35
+            ],
+            [
+              83.4,
+              17.8
+            ],
+            [
+              82.8,
+              18.45
+            ],
+            [
+              81.4,
+              18.05
+            ],
+            [
+              80.5,
+              17.35
+            ],
+            [
+              79.9,
+              16.2
+            ],
+            [
+              80.0,
+              15.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 2,
+        "date": "c. 624 CE",
+        "kingdom": "frontier",
+        "status": "hatch",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1,
+              14.1
+            ],
+            [
+              78.1,
+              13.8
+            ],
+            [
+              79.4,
+              14.2
+            ],
+            [
+              80.1,
+              15.2
+            ],
+            [
+              79.55,
+              15.9
+            ],
+            [
+              78.0,
+              15.85
+            ],
+            [
+              77.2,
+              15.2
+            ],
+            [
+              77.1,
+              14.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 2,
+        "date": "c. 624 CE",
+        "kingdom": "ganga",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.1,
+              11.25
+            ],
+            [
+              76.5,
+              10.9
+            ],
+            [
+              77.8,
+              11.45
+            ],
+            [
+              78.0,
+              12.8
+            ],
+            [
+              77.6,
+              14.25
+            ],
+            [
+              76.1,
+              14.1
+            ],
+            [
+              75.0,
+              13.0
+            ],
+            [
+              75.1,
+              11.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 2,
+        "date": "c. 624 CE",
+        "kingdom": "pandya",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.8,
+              8.15
+            ],
+            [
+              78.0,
+              8.15
+            ],
+            [
+              79.25,
+              9.25
+            ],
+            [
+              79.0,
+              10.65
+            ],
+            [
+              77.8,
+              10.8
+            ],
+            [
+              76.7,
+              10.0
+            ],
+            [
+              76.8,
+              8.15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 3,
+        "date": "634\u2013635 CE",
+        "kingdom": "badami",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.5,
+              16.9
+            ],
+            [
+              72.9,
+              20.7
+            ],
+            [
+              74.4,
+              21.7
+            ],
+            [
+              77.5,
+              21.8
+            ],
+            [
+              79.0,
+              20.6
+            ],
+            [
+              80.0,
+              18.7
+            ],
+            [
+              79.7,
+              17.0
+            ],
+            [
+              78.8,
+              15.6
+            ],
+            [
+              77.5,
+              14.5
+            ],
+            [
+              75.7,
+              14.2
+            ],
+            [
+              74.1,
+              14.4
+            ],
+            [
+              72.5,
+              16.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 3,
+        "date": "634\u2013635 CE",
+        "kingdom": "pallava",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.05,
+              11.45
+            ],
+            [
+              79.35,
+              11.1
+            ],
+            [
+              80.25,
+              11.6
+            ],
+            [
+              80.65,
+              13.5
+            ],
+            [
+              80.75,
+              14.65
+            ],
+            [
+              79.45,
+              14.9
+            ],
+            [
+              78.3,
+              14.2
+            ],
+            [
+              77.9,
+              13.0
+            ],
+            [
+              78.05,
+              11.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 3,
+        "date": "634\u2013635 CE",
+        "kingdom": "pallava",
+        "status": "wash",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.6,
+              10.6
+            ],
+            [
+              79.8,
+              10.4
+            ],
+            [
+              80.1,
+              11.8
+            ],
+            [
+              78.5,
+              12.3
+            ],
+            [
+              77.6,
+              11.7
+            ],
+            [
+              77.6,
+              10.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 3,
+        "date": "634\u2013635 CE",
+        "kingdom": "eastern",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.0,
+              15.2
+            ],
+            [
+              81.1,
+              15.25
+            ],
+            [
+              82.8,
+              16.35
+            ],
+            [
+              83.4,
+              17.8
+            ],
+            [
+              82.8,
+              18.45
+            ],
+            [
+              81.4,
+              18.05
+            ],
+            [
+              80.5,
+              17.35
+            ],
+            [
+              79.9,
+              16.2
+            ],
+            [
+              80.0,
+              15.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 3,
+        "date": "634\u2013635 CE",
+        "kingdom": "frontier",
+        "status": "hatch",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1,
+              14.1
+            ],
+            [
+              78.1,
+              13.8
+            ],
+            [
+              79.4,
+              14.2
+            ],
+            [
+              80.1,
+              15.2
+            ],
+            [
+              79.55,
+              15.9
+            ],
+            [
+              78.0,
+              15.85
+            ],
+            [
+              77.2,
+              15.2
+            ],
+            [
+              77.1,
+              14.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 3,
+        "date": "634\u2013635 CE",
+        "kingdom": "ganga",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.1,
+              11.25
+            ],
+            [
+              76.5,
+              10.9
+            ],
+            [
+              77.8,
+              11.45
+            ],
+            [
+              78.0,
+              12.8
+            ],
+            [
+              77.6,
+              14.25
+            ],
+            [
+              76.1,
+              14.1
+            ],
+            [
+              75.0,
+              13.0
+            ],
+            [
+              75.1,
+              11.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 3,
+        "date": "634\u2013635 CE",
+        "kingdom": "pandya",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.8,
+              8.15
+            ],
+            [
+              78.0,
+              8.15
+            ],
+            [
+              79.25,
+              9.25
+            ],
+            [
+              79.0,
+              10.65
+            ],
+            [
+              77.8,
+              10.8
+            ],
+            [
+              76.7,
+              10.0
+            ],
+            [
+              76.8,
+              8.15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 4,
+        "date": "EARLY 7TH CENTURY",
+        "kingdom": "badami",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.5,
+              16.9
+            ],
+            [
+              72.9,
+              20.7
+            ],
+            [
+              74.4,
+              21.7
+            ],
+            [
+              77.5,
+              21.8
+            ],
+            [
+              79.0,
+              20.6
+            ],
+            [
+              80.0,
+              18.7
+            ],
+            [
+              79.7,
+              17.0
+            ],
+            [
+              78.8,
+              15.6
+            ],
+            [
+              77.5,
+              14.5
+            ],
+            [
+              75.7,
+              14.2
+            ],
+            [
+              74.1,
+              14.4
+            ],
+            [
+              72.5,
+              16.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 4,
+        "date": "EARLY 7TH CENTURY",
+        "kingdom": "pallava",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.05,
+              11.45
+            ],
+            [
+              79.35,
+              11.1
+            ],
+            [
+              80.25,
+              11.6
+            ],
+            [
+              80.65,
+              13.5
+            ],
+            [
+              80.75,
+              14.65
+            ],
+            [
+              79.45,
+              14.9
+            ],
+            [
+              78.3,
+              14.2
+            ],
+            [
+              77.9,
+              13.0
+            ],
+            [
+              78.05,
+              11.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 4,
+        "date": "EARLY 7TH CENTURY",
+        "kingdom": "pallava",
+        "status": "wash",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.6,
+              10.6
+            ],
+            [
+              79.8,
+              10.4
+            ],
+            [
+              80.1,
+              11.8
+            ],
+            [
+              78.5,
+              12.3
+            ],
+            [
+              77.6,
+              11.7
+            ],
+            [
+              77.6,
+              10.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 4,
+        "date": "EARLY 7TH CENTURY",
+        "kingdom": "eastern",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.0,
+              15.2
+            ],
+            [
+              81.1,
+              15.25
+            ],
+            [
+              82.8,
+              16.35
+            ],
+            [
+              83.4,
+              17.8
+            ],
+            [
+              82.8,
+              18.45
+            ],
+            [
+              81.4,
+              18.05
+            ],
+            [
+              80.5,
+              17.35
+            ],
+            [
+              79.9,
+              16.2
+            ],
+            [
+              80.0,
+              15.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 4,
+        "date": "EARLY 7TH CENTURY",
+        "kingdom": "frontier",
+        "status": "hatch",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1,
+              14.1
+            ],
+            [
+              78.1,
+              13.8
+            ],
+            [
+              79.4,
+              14.2
+            ],
+            [
+              80.1,
+              15.2
+            ],
+            [
+              79.55,
+              15.9
+            ],
+            [
+              78.0,
+              15.85
+            ],
+            [
+              77.2,
+              15.2
+            ],
+            [
+              77.1,
+              14.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 4,
+        "date": "EARLY 7TH CENTURY",
+        "kingdom": "ganga",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.1,
+              11.25
+            ],
+            [
+              76.5,
+              10.9
+            ],
+            [
+              77.8,
+              11.45
+            ],
+            [
+              78.0,
+              12.8
+            ],
+            [
+              77.6,
+              14.25
+            ],
+            [
+              76.1,
+              14.1
+            ],
+            [
+              75.0,
+              13.0
+            ],
+            [
+              75.1,
+              11.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 4,
+        "date": "EARLY 7TH CENTURY",
+        "kingdom": "pandya",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.8,
+              8.15
+            ],
+            [
+              78.0,
+              8.15
+            ],
+            [
+              79.25,
+              9.25
+            ],
+            [
+              79.0,
+              10.65
+            ],
+            [
+              77.8,
+              10.8
+            ],
+            [
+              76.7,
+              10.0
+            ],
+            [
+              76.8,
+              8.15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 5,
+        "date": "c. 642 CE",
+        "kingdom": "badami",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.7,
+              17.2
+            ],
+            [
+              73.1,
+              20.5
+            ],
+            [
+              74.7,
+              21.3
+            ],
+            [
+              77.5,
+              21.5
+            ],
+            [
+              79.1,
+              20.2
+            ],
+            [
+              79.1,
+              18.2
+            ],
+            [
+              77.8,
+              17.1
+            ],
+            [
+              76.6,
+              16.8
+            ],
+            [
+              75.0,
+              16.5
+            ],
+            [
+              73.7,
+              16.1
+            ],
+            [
+              72.7,
+              17.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 5,
+        "date": "c. 642 CE",
+        "kingdom": "pallava",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.05,
+              11.45
+            ],
+            [
+              79.35,
+              11.1
+            ],
+            [
+              80.25,
+              11.6
+            ],
+            [
+              80.65,
+              13.5
+            ],
+            [
+              80.75,
+              14.65
+            ],
+            [
+              79.45,
+              14.9
+            ],
+            [
+              78.3,
+              14.2
+            ],
+            [
+              77.9,
+              13.0
+            ],
+            [
+              78.05,
+              11.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 5,
+        "date": "c. 642 CE",
+        "kingdom": "pallava",
+        "status": "wash",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.6,
+              10.6
+            ],
+            [
+              79.8,
+              10.4
+            ],
+            [
+              80.1,
+              11.8
+            ],
+            [
+              78.5,
+              12.3
+            ],
+            [
+              77.6,
+              11.7
+            ],
+            [
+              77.6,
+              10.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 5,
+        "date": "c. 642 CE",
+        "kingdom": "eastern",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.0,
+              15.2
+            ],
+            [
+              81.1,
+              15.25
+            ],
+            [
+              82.8,
+              16.35
+            ],
+            [
+              83.4,
+              17.8
+            ],
+            [
+              82.8,
+              18.45
+            ],
+            [
+              81.4,
+              18.05
+            ],
+            [
+              80.5,
+              17.35
+            ],
+            [
+              79.9,
+              16.2
+            ],
+            [
+              80.0,
+              15.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 5,
+        "date": "c. 642 CE",
+        "kingdom": "influence",
+        "status": "hatch",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.1,
+              14.0
+            ],
+            [
+              75.0,
+              14.3
+            ],
+            [
+              76.1,
+              14.4
+            ],
+            [
+              77.6,
+              14.8
+            ],
+            [
+              78.15,
+              15.6
+            ],
+            [
+              77.1,
+              16.55
+            ],
+            [
+              75.6,
+              16.65
+            ],
+            [
+              74.6,
+              16.0
+            ],
+            [
+              74.1,
+              14.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 5,
+        "date": "c. 642 CE",
+        "kingdom": "ganga",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.1,
+              11.25
+            ],
+            [
+              76.5,
+              10.9
+            ],
+            [
+              77.8,
+              11.45
+            ],
+            [
+              78.0,
+              12.8
+            ],
+            [
+              77.6,
+              14.25
+            ],
+            [
+              76.1,
+              14.1
+            ],
+            [
+              75.0,
+              13.0
+            ],
+            [
+              75.1,
+              11.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 5,
+        "date": "c. 642 CE",
+        "kingdom": "pandya",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.8,
+              8.15
+            ],
+            [
+              78.0,
+              8.15
+            ],
+            [
+              79.25,
+              9.25
+            ],
+            [
+              79.0,
+              10.65
+            ],
+            [
+              77.8,
+              10.8
+            ],
+            [
+              76.7,
+              10.0
+            ],
+            [
+              76.8,
+              8.15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 6,
+        "date": "c. 655 CE onward",
+        "kingdom": "badami",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.5,
+              16.9
+            ],
+            [
+              72.9,
+              20.7
+            ],
+            [
+              74.4,
+              21.7
+            ],
+            [
+              77.5,
+              21.8
+            ],
+            [
+              79.0,
+              20.6
+            ],
+            [
+              80.0,
+              18.7
+            ],
+            [
+              79.7,
+              17.0
+            ],
+            [
+              78.8,
+              15.6
+            ],
+            [
+              77.5,
+              14.5
+            ],
+            [
+              75.7,
+              14.2
+            ],
+            [
+              74.1,
+              14.4
+            ],
+            [
+              72.5,
+              16.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 6,
+        "date": "c. 655 CE onward",
+        "kingdom": "pallava",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.05,
+              11.45
+            ],
+            [
+              79.35,
+              11.1
+            ],
+            [
+              80.25,
+              11.6
+            ],
+            [
+              80.65,
+              13.5
+            ],
+            [
+              80.75,
+              14.65
+            ],
+            [
+              79.45,
+              14.9
+            ],
+            [
+              78.3,
+              14.2
+            ],
+            [
+              77.9,
+              13.0
+            ],
+            [
+              78.05,
+              11.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 6,
+        "date": "c. 655 CE onward",
+        "kingdom": "pallava",
+        "status": "wash",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.6,
+              10.6
+            ],
+            [
+              79.8,
+              10.4
+            ],
+            [
+              80.1,
+              11.8
+            ],
+            [
+              78.5,
+              12.3
+            ],
+            [
+              77.6,
+              11.7
+            ],
+            [
+              77.6,
+              10.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 6,
+        "date": "c. 655 CE onward",
+        "kingdom": "eastern",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.0,
+              15.2
+            ],
+            [
+              81.1,
+              15.25
+            ],
+            [
+              82.8,
+              16.35
+            ],
+            [
+              83.4,
+              17.8
+            ],
+            [
+              82.8,
+              18.45
+            ],
+            [
+              81.4,
+              18.05
+            ],
+            [
+              80.5,
+              17.35
+            ],
+            [
+              79.9,
+              16.2
+            ],
+            [
+              80.0,
+              15.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 6,
+        "date": "c. 655 CE onward",
+        "kingdom": "frontier",
+        "status": "hatch",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1,
+              14.1
+            ],
+            [
+              78.1,
+              13.8
+            ],
+            [
+              79.4,
+              14.2
+            ],
+            [
+              80.1,
+              15.2
+            ],
+            [
+              79.55,
+              15.9
+            ],
+            [
+              78.0,
+              15.85
+            ],
+            [
+              77.2,
+              15.2
+            ],
+            [
+              77.1,
+              14.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 6,
+        "date": "c. 655 CE onward",
+        "kingdom": "ganga",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.1,
+              11.25
+            ],
+            [
+              76.5,
+              10.9
+            ],
+            [
+              77.8,
+              11.45
+            ],
+            [
+              78.0,
+              12.8
+            ],
+            [
+              77.6,
+              14.25
+            ],
+            [
+              76.1,
+              14.1
+            ],
+            [
+              75.0,
+              13.0
+            ],
+            [
+              75.1,
+              11.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 6,
+        "date": "c. 655 CE onward",
+        "kingdom": "pandya",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.8,
+              8.15
+            ],
+            [
+              78.0,
+              8.15
+            ],
+            [
+              79.25,
+              9.25
+            ],
+            [
+              79.0,
+              10.65
+            ],
+            [
+              77.8,
+              10.8
+            ],
+            [
+              76.7,
+              10.0
+            ],
+            [
+              76.8,
+              8.15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 7,
+        "date": "PROBABLY AFTER 674",
+        "kingdom": "badami",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.5,
+              16.9
+            ],
+            [
+              72.9,
+              20.7
+            ],
+            [
+              74.4,
+              21.7
+            ],
+            [
+              77.5,
+              21.8
+            ],
+            [
+              79.0,
+              20.6
+            ],
+            [
+              80.0,
+              18.7
+            ],
+            [
+              79.7,
+              17.0
+            ],
+            [
+              78.8,
+              15.6
+            ],
+            [
+              77.5,
+              14.5
+            ],
+            [
+              75.7,
+              14.2
+            ],
+            [
+              74.1,
+              14.4
+            ],
+            [
+              72.5,
+              16.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 7,
+        "date": "PROBABLY AFTER 674",
+        "kingdom": "pallava",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.05,
+              11.45
+            ],
+            [
+              79.35,
+              11.1
+            ],
+            [
+              80.25,
+              11.6
+            ],
+            [
+              80.65,
+              13.5
+            ],
+            [
+              80.75,
+              14.65
+            ],
+            [
+              79.45,
+              14.9
+            ],
+            [
+              78.3,
+              14.2
+            ],
+            [
+              77.9,
+              13.0
+            ],
+            [
+              78.05,
+              11.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 7,
+        "date": "PROBABLY AFTER 674",
+        "kingdom": "pallava",
+        "status": "wash",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.6,
+              10.6
+            ],
+            [
+              79.8,
+              10.4
+            ],
+            [
+              80.1,
+              11.8
+            ],
+            [
+              78.5,
+              12.3
+            ],
+            [
+              77.6,
+              11.7
+            ],
+            [
+              77.6,
+              10.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 7,
+        "date": "PROBABLY AFTER 674",
+        "kingdom": "eastern",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.0,
+              15.2
+            ],
+            [
+              81.1,
+              15.25
+            ],
+            [
+              82.8,
+              16.35
+            ],
+            [
+              83.4,
+              17.8
+            ],
+            [
+              82.8,
+              18.45
+            ],
+            [
+              81.4,
+              18.05
+            ],
+            [
+              80.5,
+              17.35
+            ],
+            [
+              79.9,
+              16.2
+            ],
+            [
+              80.0,
+              15.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 7,
+        "date": "PROBABLY AFTER 674",
+        "kingdom": "frontier",
+        "status": "hatch",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1,
+              14.1
+            ],
+            [
+              78.1,
+              13.8
+            ],
+            [
+              79.4,
+              14.2
+            ],
+            [
+              80.1,
+              15.2
+            ],
+            [
+              79.55,
+              15.9
+            ],
+            [
+              78.0,
+              15.85
+            ],
+            [
+              77.2,
+              15.2
+            ],
+            [
+              77.1,
+              14.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 7,
+        "date": "PROBABLY AFTER 674",
+        "kingdom": "ganga",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.1,
+              11.25
+            ],
+            [
+              76.5,
+              10.9
+            ],
+            [
+              77.8,
+              11.45
+            ],
+            [
+              78.0,
+              12.8
+            ],
+            [
+              77.6,
+              14.25
+            ],
+            [
+              76.1,
+              14.1
+            ],
+            [
+              75.0,
+              13.0
+            ],
+            [
+              75.1,
+              11.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 7,
+        "date": "PROBABLY AFTER 674",
+        "kingdom": "pandya",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.8,
+              8.15
+            ],
+            [
+              78.0,
+              8.15
+            ],
+            [
+              79.25,
+              9.25
+            ],
+            [
+              79.0,
+              10.65
+            ],
+            [
+              77.8,
+              10.8
+            ],
+            [
+              76.7,
+              10.0
+            ],
+            [
+              76.8,
+              8.15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 8,
+        "date": "c. 741\u2013742 CE",
+        "kingdom": "badami",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.5,
+              16.9
+            ],
+            [
+              72.9,
+              20.7
+            ],
+            [
+              74.4,
+              21.7
+            ],
+            [
+              77.5,
+              21.8
+            ],
+            [
+              79.0,
+              20.6
+            ],
+            [
+              80.0,
+              18.7
+            ],
+            [
+              79.7,
+              17.0
+            ],
+            [
+              78.8,
+              15.6
+            ],
+            [
+              77.5,
+              14.5
+            ],
+            [
+              75.7,
+              14.2
+            ],
+            [
+              74.1,
+              14.4
+            ],
+            [
+              72.5,
+              16.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 8,
+        "date": "c. 741\u2013742 CE",
+        "kingdom": "pallava",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.05,
+              11.45
+            ],
+            [
+              79.35,
+              11.1
+            ],
+            [
+              80.25,
+              11.6
+            ],
+            [
+              80.65,
+              13.5
+            ],
+            [
+              80.75,
+              14.65
+            ],
+            [
+              79.45,
+              14.9
+            ],
+            [
+              78.3,
+              14.2
+            ],
+            [
+              77.9,
+              13.0
+            ],
+            [
+              78.05,
+              11.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 8,
+        "date": "c. 741\u2013742 CE",
+        "kingdom": "pallava",
+        "status": "wash",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.6,
+              10.6
+            ],
+            [
+              79.8,
+              10.4
+            ],
+            [
+              80.1,
+              11.8
+            ],
+            [
+              78.5,
+              12.3
+            ],
+            [
+              77.6,
+              11.7
+            ],
+            [
+              77.6,
+              10.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 8,
+        "date": "c. 741\u2013742 CE",
+        "kingdom": "eastern",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.0,
+              15.2
+            ],
+            [
+              81.1,
+              15.25
+            ],
+            [
+              82.8,
+              16.35
+            ],
+            [
+              83.4,
+              17.8
+            ],
+            [
+              82.8,
+              18.45
+            ],
+            [
+              81.4,
+              18.05
+            ],
+            [
+              80.5,
+              17.35
+            ],
+            [
+              79.9,
+              16.2
+            ],
+            [
+              80.0,
+              15.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 8,
+        "date": "c. 741\u2013742 CE",
+        "kingdom": "frontier",
+        "status": "hatch",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1,
+              14.1
+            ],
+            [
+              78.1,
+              13.8
+            ],
+            [
+              79.4,
+              14.2
+            ],
+            [
+              80.1,
+              15.2
+            ],
+            [
+              79.55,
+              15.9
+            ],
+            [
+              78.0,
+              15.85
+            ],
+            [
+              77.2,
+              15.2
+            ],
+            [
+              77.1,
+              14.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 8,
+        "date": "c. 741\u2013742 CE",
+        "kingdom": "ganga",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.1,
+              11.25
+            ],
+            [
+              76.5,
+              10.9
+            ],
+            [
+              77.8,
+              11.45
+            ],
+            [
+              78.0,
+              12.8
+            ],
+            [
+              77.6,
+              14.25
+            ],
+            [
+              76.1,
+              14.1
+            ],
+            [
+              75.0,
+              13.0
+            ],
+            [
+              75.1,
+              11.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 8,
+        "date": "c. 741\u2013742 CE",
+        "kingdom": "pandya",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.8,
+              8.15
+            ],
+            [
+              78.0,
+              8.15
+            ],
+            [
+              79.25,
+              9.25
+            ],
+            [
+              79.0,
+              10.65
+            ],
+            [
+              77.8,
+              10.8
+            ],
+            [
+              76.7,
+              10.0
+            ],
+            [
+              76.8,
+              8.15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 9,
+        "date": "c. 753\u2013754 CE",
+        "kingdom": "rash",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.5,
+              16.2
+            ],
+            [
+              72.9,
+              20.8
+            ],
+            [
+              74.7,
+              21.9
+            ],
+            [
+              77.7,
+              21.6
+            ],
+            [
+              79.5,
+              20.3
+            ],
+            [
+              79.7,
+              18.0
+            ],
+            [
+              78.8,
+              15.5
+            ],
+            [
+              77.5,
+              14.6
+            ],
+            [
+              75.5,
+              14.0
+            ],
+            [
+              74.1,
+              14.4
+            ],
+            [
+              72.5,
+              16.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 9,
+        "date": "c. 753\u2013754 CE",
+        "kingdom": "pallava",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.05,
+              11.45
+            ],
+            [
+              79.35,
+              11.1
+            ],
+            [
+              80.25,
+              11.6
+            ],
+            [
+              80.65,
+              13.5
+            ],
+            [
+              80.75,
+              14.65
+            ],
+            [
+              79.45,
+              14.9
+            ],
+            [
+              78.3,
+              14.2
+            ],
+            [
+              77.9,
+              13.0
+            ],
+            [
+              78.05,
+              11.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 9,
+        "date": "c. 753\u2013754 CE",
+        "kingdom": "pallava",
+        "status": "wash",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.6,
+              10.6
+            ],
+            [
+              79.8,
+              10.4
+            ],
+            [
+              80.1,
+              11.8
+            ],
+            [
+              78.5,
+              12.3
+            ],
+            [
+              77.6,
+              11.7
+            ],
+            [
+              77.6,
+              10.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 9,
+        "date": "c. 753\u2013754 CE",
+        "kingdom": "eastern",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.0,
+              15.2
+            ],
+            [
+              81.1,
+              15.25
+            ],
+            [
+              82.8,
+              16.35
+            ],
+            [
+              83.4,
+              17.8
+            ],
+            [
+              82.8,
+              18.45
+            ],
+            [
+              81.4,
+              18.05
+            ],
+            [
+              80.5,
+              17.35
+            ],
+            [
+              79.9,
+              16.2
+            ],
+            [
+              80.0,
+              15.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 9,
+        "date": "c. 753\u2013754 CE",
+        "kingdom": "ganga",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.1,
+              11.25
+            ],
+            [
+              76.5,
+              10.9
+            ],
+            [
+              77.8,
+              11.45
+            ],
+            [
+              78.0,
+              12.8
+            ],
+            [
+              77.6,
+              14.25
+            ],
+            [
+              76.1,
+              14.1
+            ],
+            [
+              75.0,
+              13.0
+            ],
+            [
+              75.1,
+              11.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 9,
+        "date": "c. 753\u2013754 CE",
+        "kingdom": "pandya",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.8,
+              8.15
+            ],
+            [
+              78.0,
+              8.15
+            ],
+            [
+              79.25,
+              9.25
+            ],
+            [
+              79.0,
+              10.65
+            ],
+            [
+              77.8,
+              10.8
+            ],
+            [
+              76.7,
+              10.0
+            ],
+            [
+              76.8,
+              8.15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 10,
+        "date": "LATE 9TH CENTURY",
+        "kingdom": "rash",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.5,
+              16.2
+            ],
+            [
+              72.9,
+              20.8
+            ],
+            [
+              74.7,
+              21.9
+            ],
+            [
+              77.7,
+              21.6
+            ],
+            [
+              79.5,
+              20.3
+            ],
+            [
+              79.7,
+              18.0
+            ],
+            [
+              78.8,
+              15.5
+            ],
+            [
+              77.5,
+              14.6
+            ],
+            [
+              75.5,
+              14.0
+            ],
+            [
+              74.1,
+              14.4
+            ],
+            [
+              72.5,
+              16.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 10,
+        "date": "LATE 9TH CENTURY",
+        "kingdom": "chola",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.9,
+              10.7
+            ],
+            [
+              79.8,
+              10.45
+            ],
+            [
+              80.25,
+              11.8
+            ],
+            [
+              80.55,
+              13.6
+            ],
+            [
+              80.3,
+              14.0
+            ],
+            [
+              79.0,
+              13.9
+            ],
+            [
+              78.2,
+              12.8
+            ],
+            [
+              77.7,
+              11.8
+            ],
+            [
+              77.9,
+              10.7
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 10,
+        "date": "LATE 9TH CENTURY",
+        "kingdom": "eastern",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.0,
+              15.2
+            ],
+            [
+              81.1,
+              15.25
+            ],
+            [
+              82.8,
+              16.35
+            ],
+            [
+              83.4,
+              17.8
+            ],
+            [
+              82.8,
+              18.45
+            ],
+            [
+              81.4,
+              18.05
+            ],
+            [
+              80.5,
+              17.35
+            ],
+            [
+              79.9,
+              16.2
+            ],
+            [
+              80.0,
+              15.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 10,
+        "date": "LATE 9TH CENTURY",
+        "kingdom": "ganga",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.1,
+              11.25
+            ],
+            [
+              76.5,
+              10.9
+            ],
+            [
+              77.8,
+              11.45
+            ],
+            [
+              78.0,
+              12.8
+            ],
+            [
+              77.6,
+              14.25
+            ],
+            [
+              76.1,
+              14.1
+            ],
+            [
+              75.0,
+              13.0
+            ],
+            [
+              75.1,
+              11.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "scene": 10,
+        "date": "LATE 9TH CENTURY",
+        "kingdom": "pandya",
+        "status": "core",
+        "confidence": "approximate regional envelope; not a surveyed border"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.8,
+              8.15
+            ],
+            [
+              78.0,
+              8.15
+            ],
+            [
+              79.25,
+              9.25
+            ],
+            [
+              79.0,
+              10.65
+            ],
+            [
+              77.8,
+              10.8
+            ],
+            [
+              76.7,
+              10.0
+            ],
+            [
+              76.8,
+              8.15
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
